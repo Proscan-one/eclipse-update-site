@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?metadataRepository version='1.1.0'?>
+<repository name='ProScan Update Site' type='org.eclipse.equinox.internal.p2.metadata.repository.LocalMetadataRepository' version='1'>
+  <properties size='2'>
+    <property name='p2.timestamp' value='1710950400000'/>
+    <property name='p2.compressed' value='false'/>
+  </properties>
+  <units size='2'>
+    <unit id='com.proscan.eclipse.feature.feature.group' version='1.0.0'>
+      <update id='com.proscan.eclipse.feature.feature.group' range='[0.0.0,1.0.0)' severity='0'/>
+      <properties size='4'>
+        <property name='org.eclipse.equinox.p2.name' value='ProScan Security Scanner'/>
+        <property name='org.eclipse.equinox.p2.description' value='Security scanning integration for Eclipse IDE.'/>
+        <property name='org.eclipse.equinox.p2.provider' value='ProScan'/>
+        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
+      </properties>
+      <provides size='1'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='com.proscan.eclipse.feature.feature.group' version='1.0.0'/>
+      </provides>
+      <requires size='1'>
+        <required namespace='org.eclipse.equinox.p2.iu' name='com.proscan.eclipse' range='[1.0.0,1.0.0]'/>
+      </requires>
+      <touchpoint id='null' version='0.0.0'/>
+    </unit>
+    <unit id='com.proscan.eclipse' version='1.0.0'>
+      <update id='com.proscan.eclipse' range='[0.0.0,1.0.0)' severity='0'/>
+      <properties size='3'>
+        <property name='org.eclipse.equinox.p2.name' value='ProScan Eclipse Plugin'/>
+        <property name='org.eclipse.equinox.p2.provider' value='ProScan'/>
+        <property name='org.eclipse.equinox.p2.bundle.localization' value='plugin'/>
+      </properties>
+      <provides size='2'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='com.proscan.eclipse' version='1.0.0'/>
+        <provided namespace='osgi.bundle' name='com.proscan.eclipse' version='1.0.0'/>
+      </provides>
+      <requires size='6'>
+        <required namespace='osgi.bundle' name='org.eclipse.ui' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.core.resources' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.jface' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.jface.text' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.ui.ide' range='0.0.0'/>
+      </requires>
+      <artifacts size='1'>
+        <artifact classifier='osgi.bundle' id='com.proscan.eclipse' version='1.0.0'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'>
+        <instructions size='2'>
+          <instruction key='manifest'>Bundle-ManifestVersion: 2&#xA;Bundle-SymbolicName: com.proscan.eclipse;singleton:=true&#xA;Bundle-Version: 1.0.0&#xA;Bundle-Name: ProScan Eclipse Plugin&#xA;Bundle-Vendor: ProScan</instruction>
+          <instruction key='zipped'>false</instruction>
+        </instructions>
+      </touchpoint>
+    </unit>
+  </units>
+</repository>

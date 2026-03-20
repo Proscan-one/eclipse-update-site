@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description url="https://proscan-one.github.io/eclipse-update-site/">
+      ProScan Security Scanner Update Site
+   </description>
+
+   <feature url="features/com.proscan.eclipse.feature_1.0.0.jar" id="com.proscan.eclipse.feature" version="1.0.0">
+      <category name="proscan"/>
+   </feature>
+
+   <category-def name="proscan" label="ProScan Security">
+      <description>ProScan security scanning integration for Eclipse IDE.</description>
+   </category-def>
+</site>
